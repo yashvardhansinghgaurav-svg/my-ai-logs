@@ -4823,3 +4823,4 @@ Harsh Mehta
 - [joaoCosta-CA](https://github.com/joaoCosta-CA)
 - [99opdevs](https://github.com/99opdevs)
 - [Rufino Morales](https://github.com/Rufinomorales1914)
+ - Yashvardhan Singh (https://github.com) entry 150
